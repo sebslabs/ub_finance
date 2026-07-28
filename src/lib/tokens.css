@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+:root {
+  /* Color Tokens */
+  --color-primary: #0A2F6B;
+  --color-secondary: #2563EB;
+  --color-accent: #F04E23;
+  --color-success: #16A34A;
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #0F172A;
+  --color-muted: #64748B;
+  --color-border: #E5E7EB;
+
+  /* Typography Tokens - Outfit Font Family */
+  --font-sans: 'Outfit', var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --text-hero: clamp(2.25rem, 5vw, 4.25rem);     /* Fluid: 36px to 68px */
+  --text-section: clamp(1.5rem, 3vw, 2.75rem);   /* Fluid: 24px to 44px */
+  --text-card: clamp(1.25rem, 2vw, 1.5rem);      /* Fluid: 20px to 24px */
+  --text-body: 1.125rem;                        /* 18px Baseline */
+
+  /* Spacing Scale (8px Spatial Grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 64px;
+
+  /* Elevation & Borders */
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-card: 0 4px 20px -4px rgba(15, 23, 42, 0.08);
+  --shadow-elevated: 0 12px 32px -4px rgba(15, 23, 42, 0.12);
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.45);
+}
+
+/* Global Reset & Base Typography */
+html, body, button, input, select, textarea {
+  font-family: var(--font-sans);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessible Keyboard Focus Ring */
+*:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: 4px;
+}
